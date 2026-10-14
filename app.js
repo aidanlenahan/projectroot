@@ -23,7 +23,10 @@ function renderList(projects) {
     const isModal = p.open === 'modal' && p.modal;
     const a = el('a');
     a.href = isModal ? `#${p.id}` : p.link;
-    if (!isModal && /^https?:/.test(p.link)) a.rel = 'noopener';
+    if (!isModal) {
+      a.target = '_blank';
+      a.rel = 'noopener';
+    }
 
     a.append(el('span', 'title', p.title));
     const right = el('span', 'desc', p.summary);
@@ -109,6 +112,7 @@ function openModal(p) {
   if (p.link) {
     const link = el('a', 'button', 'Visit ↗');
     link.href = p.link;
+    link.target = '_blank';
     link.rel = 'noopener';
     text.append(link);
   }
@@ -126,9 +130,11 @@ modal.addEventListener('close', () => history.replaceState(null, '', location.pa
 
 fetch('projects.json')
   .then(r => r.json())
-  .then(({ projects }) => {
+  .then(({ projects: all }) => {
+    // "listed": false keeps a project portfolio-only.
+    const projects = all.filter(p => p.listed !== false);
     renderList(projects);
-    // Deep link: project.alenahan.net/#homelab opens that project's modal.
+    // Deep link: alenahan.net/#homelab opens that project's modal.
     const linked = projects.find(p => `#${p.id}` === location.hash && p.modal);
     if (linked) openModal(linked);
   })
