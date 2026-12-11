@@ -126,7 +126,7 @@
         "PWA"
       ],
       "open": "modal",
-      "link": "https://gem.aidanlenahan.com",
+      "link": "https://gem.alenahan.net",
       "modal": {
         "description": "GEM (Group Event Manager) is an installable progressive web app that gets friend group plans out of the group chat and into reality. Private groups get events with RSVPs, tags, and calendar export, real-time chat channels over WebSockets, shared event photo albums, and push and email notifications. Built full-stack in TypeScript: a React frontend and a Fastify API on PostgreSQL, with Redis-backed background job queues.",
         "images": [
@@ -200,7 +200,7 @@
         "icon": "fas fa-calendar-check",
         "links": [
           {
-            "href": "https://gem.aidanlenahan.com",
+            "href": "https://gem.alenahan.net",
             "label": "Visit Site"
           },
           {
