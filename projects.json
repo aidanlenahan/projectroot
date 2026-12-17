@@ -613,6 +613,47 @@
         "icon": "fas fa-mobile-alt",
         "linkLabel": "Source Code"
       }
+    },
+    {
+      "id": "todontist",
+      "title": "todontist",
+      "summary": "open-source Todoist clone for my own use",
+      "tags": [
+        "TypeScript",
+        "React",
+        "Hono",
+        "SQLite",
+        "PWA"
+      ],
+      "open": "modal",
+      "link": "https://github.com/aidanlenahan/todontist",
+      "modal": {
+        "description": "Open-source clone of my favorite to-do list app, Todoist, for my own use.",
+        "images": [
+          {
+            "src": "img/todontist/hero.webp",
+            "alt": "Todontist landing page"
+          },
+          {
+            "src": "img/todontist/today.webp",
+            "alt": "Todontist Today view with tasks across projects"
+          },
+          {
+            "src": "img/todontist/quick-add.webp",
+            "alt": "Todontist Quick Add parsing a date, project, priority and label"
+          },
+          {
+            "src": "img/todontist/project.webp",
+            "alt": "Todontist School project list"
+          }
+        ]
+      },
+      "portfolio": {
+        "title": "Todontist",
+        "descriptionFrom": "modal",
+        "icon": "fas fa-check-circle",
+        "linkLabel": "Source Code"
+      }
     }
   ]
 }
