@@ -547,6 +547,11 @@
           {
             "href": "https://github.com/aidanlenahan/kindle-dash",
             "label": "Source Code"
+          },
+          {
+            "href": "https://aidanlenahan.com/blog/articles/kindle-dash",
+            "label": "Read Article",
+            "icon": "fas fa-book-open"
           }
         ]
       }
