@@ -19,6 +19,14 @@
       "id": "dogs",
       "title": "dog walking",
       "summary": "marketing site for dog walking business",
+      "repo": "aidanlenahan/dogs",
+      "kind": [
+        "software"
+      ],
+      "categories": [
+        "Website",
+        "Client Work"
+      ],
       "tags": [
         "HTML",
         "CSS",
@@ -64,6 +72,14 @@
       "id": "pharmreach",
       "title": "pharmreach",
       "summary": "find medicine at nearby pharmacies (HackRU 2026)",
+      "repo": "aidanlenahan/pharmreach",
+      "kind": [
+        "software"
+      ],
+      "categories": [
+        "Web App",
+        "Hackathon"
+      ],
       "tags": [
         "React",
         "TypeScript",
@@ -132,6 +148,13 @@
       "id": "gem",
       "title": "gem",
       "summary": "group event manager: plans, chat, and photos for friend groups",
+      "repo": "aidanlenahan/gem",
+      "kind": [
+        "software"
+      ],
+      "categories": [
+        "Web App"
+      ],
       "tags": [
         "TypeScript",
         "React",
@@ -230,6 +253,14 @@
       "id": "bucit",
       "title": "bucit",
       "summary": "tech support ticketing platform for my high school",
+      "repo": "aidanlenahan/bucit",
+      "kind": [
+        "software"
+      ],
+      "categories": [
+        "Web App",
+        "Education"
+      ],
       "tags": [
         "PHP",
         "MySQL",
@@ -274,6 +305,15 @@
       "id": "secdiagdrop",
       "title": "secdiagdrop",
       "summary": "USB-launched Windows maintenance and diagnostics tool for nonprofits",
+      "repo": "aidanlenahan/secdiagdrop",
+      "kind": [
+        "software"
+      ],
+      "categories": [
+        "Tool",
+        "Security",
+        "Nonprofit"
+      ],
       "tags": [
         "PowerShell",
         "Google Apps Script",
@@ -312,6 +352,14 @@
       "id": "emmy-strong",
       "title": "emmy strong",
       "summary": "nonprofit site for bone marrow donor awareness",
+      "repo": "aidanlenahan/emmystrong",
+      "kind": [
+        "software"
+      ],
+      "categories": [
+        "Website",
+        "Nonprofit"
+      ],
       "tags": [
         "HTML5",
         "CSS3",
@@ -350,6 +398,14 @@
       "id": "gymnastics",
       "title": "gymnastics fund",
       "summary": "nonprofit fundraising site for RBR gymnastics",
+      "repo": "aidanlenahan/rbrgymnastics",
+      "kind": [
+        "software"
+      ],
+      "categories": [
+        "Website",
+        "Nonprofit"
+      ],
       "tags": [
         "HTML5",
         "CSS3",
@@ -391,6 +447,16 @@
       "id": "homelab",
       "title": "homelab",
       "summary": "self-hosted infrastructure",
+      "repo": "aidanlenahan/homelab",
+      "kind": [
+        "hardware",
+        "software"
+      ],
+      "categories": [
+        "Self-Hosted",
+        "Infrastructure"
+      ],
+      "started": "2026-01-19",
       "tags": [
         "Proxmox",
         "Docker",
@@ -434,9 +500,68 @@
       }
     },
     {
+      "id": "kindle-dash",
+      "title": "kindle dash",
+      "summary": "decade-old Kindle 4 reborn as an e-ink dashboard",
+      "repo": "aidanlenahan/kindle-dash",
+      "kind": [
+        "hardware",
+        "software"
+      ],
+      "categories": [
+        "Self-Hosted",
+        "Electronics"
+      ],
+      "tags": [
+        "Python",
+        "Pillow",
+        "Shell",
+        "Linux",
+        "E-ink"
+      ],
+      "open": "modal",
+      "link": "https://github.com/aidanlenahan/kindle-dash",
+      "links": [
+        {
+          "href": "https://kindledash.alenahan.net",
+          "label": "Try the simulator"
+        },
+        {
+          "href": "https://github.com/aidanlenahan/kindle-dash",
+          "label": "Source"
+        }
+      ],
+      "modal": {
+        "description": "An obsolete, decade-old Kindle 4 brought back to life as an always-on e-ink dashboard, with a clean aesthetic and a full set of screens: clocks, timers, stock tickers, Spotify now playing, a habit tracker, weather, and settings to customize it all. Fully open-source, and it runs on as little as 512 MB of RAM, a Debian install, and a dream."
+      },
+      "portfolio": {
+        "title": "Kindle E-ink Dashboard",
+        "descriptionFrom": "modal",
+        "icon": "fas fa-mobile-alt",
+        "links": [
+          {
+            "href": "https://kindledash.alenahan.net",
+            "label": "Try the Simulator",
+            "icon": "fas fa-play"
+          },
+          {
+            "href": "https://github.com/aidanlenahan/kindle-dash",
+            "label": "Source Code"
+          }
+        ]
+      }
+    },
+    {
       "id": "pantry-lighting",
       "title": "pantry lighting",
       "summary": "door-triggered LED lighting circuit",
+      "kind": [
+        "hardware"
+      ],
+      "categories": [
+        "Electronics",
+        "Home Automation"
+      ],
       "listed": false,
       "tags": [
         "Electrical Engineering",
@@ -467,6 +592,14 @@
       "id": "cyberpatriot",
       "title": "cyberpatriot",
       "summary": "guides I created during my time as CyberPatriot competitor",
+      "repo": "aidanlenahan/cyberpatriot",
+      "kind": [
+        "software"
+      ],
+      "categories": [
+        "Security",
+        "Education"
+      ],
       "tags": [
         "PowerShell",
         "Bash",
@@ -493,6 +626,14 @@
       "id": "rbrctf",
       "title": "rbr ctf",
       "summary": "capture-the-flag platform for my high school",
+      "repo": "aidanlenahan/rbrctf",
+      "kind": [
+        "software"
+      ],
+      "categories": [
+        "Security",
+        "Education"
+      ],
       "tags": [
         "CTFd",
         "Cybersecurity",
@@ -537,6 +678,14 @@
       "id": "iogame",
       "title": "iogame",
       "summary": "unfinished remake of the territory-conquest game openfront.io",
+      "repo": "aidanlenahan/iogame",
+      "kind": [
+        "software"
+      ],
+      "categories": [
+        "Game",
+        "Web App"
+      ],
       "tags": [
         "JavaScript",
         "Node.js",
@@ -592,52 +741,18 @@
       }
     },
     {
-      "id": "kindle-dash",
-      "title": "kindle dash",
-      "summary": "decade-old Kindle 4 reborn as an e-ink dashboard",
-      "tags": [
-        "Python",
-        "Pillow",
-        "Shell",
-        "Linux",
-        "E-ink"
-      ],
-      "open": "modal",
-      "link": "https://github.com/aidanlenahan/kindle-dash",
-      "links": [
-        {
-          "href": "https://kindledash.alenahan.net",
-          "label": "Try the simulator"
-        },
-        {
-          "href": "https://github.com/aidanlenahan/kindle-dash",
-          "label": "Source"
-        }
-      ],
-      "modal": {
-        "description": "An obsolete, decade-old Kindle 4 brought back to life as an always-on e-ink dashboard, with a clean aesthetic and a full set of screens: clocks, timers, stock tickers, Spotify now playing, a habit tracker, weather, and settings to customize it all. Fully open-source, and it runs on as little as 512 MB of RAM, a Debian install, and a dream."
-      },
-      "portfolio": {
-        "title": "Kindle E-ink Dashboard",
-        "descriptionFrom": "modal",
-        "icon": "fas fa-mobile-alt",
-        "links": [
-          {
-            "href": "https://kindledash.alenahan.net",
-            "label": "Try the Simulator",
-            "icon": "fas fa-play"
-          },
-          {
-            "href": "https://github.com/aidanlenahan/kindle-dash",
-            "label": "Source Code"
-          }
-        ]
-      }
-    },
-    {
       "id": "todontist",
       "title": "todontist",
       "summary": "open-source Todoist clone for my own use",
+      "repo": "aidanlenahan/todontist",
+      "kind": [
+        "software"
+      ],
+      "categories": [
+        "Web App",
+        "Self-Hosted",
+        "Productivity"
+      ],
       "tags": [
         "TypeScript",
         "React",
