@@ -1,4 +1,19 @@
 {
+  "order": [
+    "gem",
+    "todontist",
+    "bucit",
+    "pharmreach",
+    "kindle-dash",
+    "secdiagdrop",
+    "emmy-strong",
+    "gymnastics",
+    "homelab",
+    "cyberpatriot",
+    "rbrctf",
+    "dogs",
+    "iogame"
+  ],
   "projects": [
     {
       "id": "dogs",
@@ -383,7 +398,7 @@
         "VPN"
       ],
       "open": "modal",
-      "link": "https://github.com/aidanlenahan",
+      "link": "https://aidanlenahan.com/blog/articles/homelab",
       "modal": {
         "description": "VMs and LXC containers on Proxmox, a NAS, smart home controllers, security services, and monitoring. A sandbox for learning, hands-on, the same tools IT teams run in production.",
         "images": [
@@ -414,7 +429,8 @@
         ],
         "icon": "fas fa-server",
         "images": [],
-        "linkLabel": "GitHub Profile"
+        "linkLabel": "Read Article",
+        "linkIcon": "fas fa-book-open"
       }
     },
     {

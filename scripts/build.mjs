@@ -10,8 +10,12 @@ const SITE = 'https://alenahan.net/';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = f => readFileSync(join(root, f), 'utf8');
 
-const { projects: all } = JSON.parse(read('projects.json'));
-const projects = all.filter(p => p.listed !== false);
+// "order" lists project ids in the order alenahan.net shows them; ids it leaves
+// out follow in projects.json order. aidanlenahan.com ignores it and keeps the
+// array order.
+const { order = [], projects: all } = JSON.parse(read('projects.json'));
+const rank = id => (order.indexOf(id) + 1 || order.length + 1);
+const projects = all.filter(p => p.listed !== false).sort((a, b) => rank(a.id) - rank(b.id));
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 

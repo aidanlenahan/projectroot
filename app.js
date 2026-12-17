@@ -136,9 +136,11 @@ modal.addEventListener('close', () => history.replaceState(null, '', location.pa
 
 fetch('projects.json')
   .then(r => r.json())
-  .then(({ projects: all }) => {
-    // "listed": false keeps a project portfolio-only.
-    const projects = all.filter(p => p.listed !== false);
+  .then(({ order = [], projects: all }) => {
+    // "listed": false keeps a project portfolio-only. "order" sets the order
+    // here (ids it leaves out follow); aidanlenahan.com keeps the array order.
+    const rank = id => (order.indexOf(id) + 1 || order.length + 1);
+    const projects = all.filter(p => p.listed !== false).sort((a, b) => rank(a.id) - rank(b.id));
     renderList(projects);
     // Deep link: alenahan.net/#homelab opens that project's modal.
     const linked = projects.find(p => `#${p.id}` === location.hash && p.modal);
