@@ -115,12 +115,18 @@ function openModal(p) {
     p.tags.forEach(t => tags.append(el('li', null, t)));
     text.append(tags);
   }
-  if (p.link) {
-    const link = el('a', 'button', 'Visit ↗');
-    link.href = p.link;
-    link.target = '_blank';
-    link.rel = 'noopener';
-    text.append(link);
+  // "links" ([{ href, label }]) gives a project several buttons; otherwise "link" gets one.
+  const links = p.links || (p.link ? [{ href: p.link, label: 'Visit' }] : []);
+  if (links.length) {
+    const row = el('div', 'buttons');
+    links.forEach((l, i) => {
+      const link = el('a', i ? 'button secondary' : 'button', `${l.label} ↗`);
+      link.href = l.href;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      row.append(link);
+    });
+    text.append(row);
   }
   parts.push(text);
 
