@@ -574,6 +574,29 @@
           }
         ]
       }
+    },
+    {
+      "id": "kindle-dash",
+      "title": "kindle dash",
+      "summary": "decade-old Kindle 4 reborn as an e-ink dashboard",
+      "tags": [
+        "Python",
+        "Pillow",
+        "Shell",
+        "Linux",
+        "E-ink"
+      ],
+      "open": "modal",
+      "link": "https://github.com/aidanlenahan/kindle-dash",
+      "modal": {
+        "description": "An obsolete, decade-old Kindle 4 brought back to life as an always-on e-ink dashboard, with a clean aesthetic and a full set of screens: clocks, timers, stock tickers, Spotify now playing, a habit tracker, weather, and settings to customize it all. Fully open-source, and it runs on as little as 512 MB of RAM, a Debian install, and a dream."
+      },
+      "portfolio": {
+        "title": "Kindle E-ink Dashboard",
+        "descriptionFrom": "modal",
+        "icon": "fas fa-mobile-alt",
+        "linkLabel": "Source Code"
+      }
     }
   ]
 }
